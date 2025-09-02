@@ -11,6 +11,8 @@ This repository provides **Microsoft 365 Defender Advanced Hunting (KQL) queries
 
 A later driver build (`wamsdk.sys`) exists, but adversaries have been observed modifying non‑authenticated certificate metadata to **retain a valid signature while changing the file hash**, evading simple hash‑based blocks. Accordingly, these hunts emphasize **behavioral signals** over static IOCs.
 
+Further reading: [Silver Fox Exploits Microsoft-Signed WatchDog Driver](https://thehackernews.com/2025/09/silver-fox-exploits-microsoft-signed.html?&web_view=true)
+
 ---
 
 ## What These Hunts Provide
